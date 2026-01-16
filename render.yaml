@@ -1,0 +1,6 @@
+{
+  "name": "discord-ticket-bot",
+  "type": "worker",
+  "buildCommand": "npm install",
+  "startCommand": "npm start"
+}

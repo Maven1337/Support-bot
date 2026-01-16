@@ -1,0 +1,17 @@
+{
+    "config_principais":
+    {
+        "cargo_staff":"1461418326424162371",
+        "channel_logs":"1208813927069384795",
+        "channel_avaliation":"1208814010468671508",
+        "category_ticket":"1439562322082267157",
+        "staff_category":"1461454937077841980",
+        "ticket_panel_channel":"1451241191793234041",
+        "staff_command_channel":"1461324209945968864"
+        },
+        "config_dentro":
+        {
+            "thumbnail":"https://cdn.discordapp.com/icons/1207376189875036180/f5494366e055b79d2bdd50eb11408334.png?size=2048",
+            "texto":"👥 **| User:** {user} \n\n💻 **| Ticket Reason:** {motivo}  \n\n 🔐** | Ticket Code: {codigo} ** \n\n🔰 **| Information:** __*Welcome to your Ticket! Please wait until a **STAFF** member assists you. Avoid tagging multiple times to prevent punishments!*__ \n\n 🧰 **| Ticket Claimed By: **{assumido}"
+        }
+}
